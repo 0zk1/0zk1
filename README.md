@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hej! Jag är Oskar Sjöstrand
 
-<!--
-**0zk1/0zk1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Nyexaminerad systemvetare med intresse för IT-säkerhet, Linux, Python och tekniska infrastrukturer. 
+Jag drivs av att lära mig ny teknik, förstå hur saker fungerar på djupet och bygga lösningar som fungerar i praktiken.
 
-Here are some ideas to get you started:
+## 🚀 Fokusområden just nu
+- Linux & Bash
+- Python (verktyg, automation, små utility-skript)
+- Grundläggande IT-säkerhet
+- Versionshantering med Git & GitHub
+- Översiktlig förståelse för containers & Kubernetes
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Mina projekt
+Här lägger jag löpande upp små projekt inom:
+- Python
+- Bash
+- Linux
+- IT-säkerhet
+- Containerteknik / Kubernetes-övningar
+
+## 🎯 Mål
+Att utvecklas inom IT-säkerhet och tekniska system — och fortsätta bygga upp en stabil och bred teknisk grund.
